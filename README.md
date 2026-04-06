@@ -2,6 +2,8 @@
 
 [![crates.io](https://img.shields.io/crates/v/catch-all-email-verifier.svg)](https://crates.io/crates/catch-all-email-verifier)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
+[![GitHub stars](https://img.shields.io/github/stars/EnrowAPI/catch-all-email-verifier-rust)](https://github.com/EnrowAPI/catch-all-email-verifier-rust)
+[![Last commit](https://img.shields.io/github/last-commit/EnrowAPI/catch-all-email-verifier-rust)](https://github.com/EnrowAPI/catch-all-email-verifier-rust/commits)
 
 Verify emails on catch-all domains with deterministic verification. Most verifiers mark catch-all emails as "risky" or "unknown" -- this one tells you if the specific mailbox actually exists.
 
@@ -104,7 +106,7 @@ Paid plans start at **$17/mo** for 1,000 credits up to **$497/mo** for 100,000 c
 ## Documentation
 
 - [Enrow API documentation](https://docs.enrow.io)
-- [Full Enrow SDK](https://github.com/enrow/enrow-rust) -- includes email finder, phone finder, reverse email lookup, and more
+- [Full Enrow SDK](https://github.com/EnrowAPI/enrow-rust) -- includes email finder, phone finder, reverse email lookup, and more
 
 ## License
 

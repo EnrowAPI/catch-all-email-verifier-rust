@@ -5,7 +5,7 @@ edition = "2021"
 description = "Verify emails on catch-all domains with deterministic verification. Powered by Enrow."
 license = "MIT"
 keywords = ["catch-all", "email-verifier", "deterministic", "b2b", "enrow"]
-repository = "https://github.com/enrow/catch-all-email-verifier-rust"
+repository = "https://github.com/EnrowAPI/catch-all-email-verifier-rust"
 
 [dependencies]
 reqwest = { version = "0.12", features = ["json"] }
